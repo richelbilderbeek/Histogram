@@ -8,5 +8,4 @@ Histogram is one of [Richèl Bilderbeek's tools](https://richelbilderbeek.github
 
 ## Links
 
-- [Source code](https://github.com/richelbilderbeek/Histogram)
 - [Richèl Bilderbeek's tools](https://richelbilderbeek.github.io/tools/)
