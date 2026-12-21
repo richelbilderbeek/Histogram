@@ -1,6 +1,7 @@
 #ifndef RIBI_HISTOGRAM_H
 #define RIBI_HISTOGRAM_H
 
+#include <iosfwd>
 #include <vector>
 
 struct HistogramCategory
@@ -27,5 +28,7 @@ struct Histogram
   private:
   std::vector<HistogramCategory> m_v;
 };
+
+std::ostream& operator<<(std::ostream& os, const Histogram& h);
 
 #endif // RIBI_HISTOGRAM_H
