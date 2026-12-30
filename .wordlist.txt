@@ -4,3 +4,9 @@ Richèl
 TestHistogram
 codecov
 io
+CI
+GoatCounter
+Zensical
+ID
+GPL
+Histogram
